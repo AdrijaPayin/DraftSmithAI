@@ -1,0 +1,38 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #eef2f6;
+  --surface: #ffffff;
+  --surface2: #e3eaf1;
+  --border: #cdd9e5;
+  --border2: #aec3d8;
+  --blueprint: #1f5f8b;
+  --blueprint-dim: #4a85ab;
+  --blueprint-light: #e1edf6;
+  --amber: #e0822f;
+  --amber-light: #fdf0e3;
+  --ink: #1b2733;
+  --ink2: #51626f;
+  --muted: #93a4b3;
+  --green: #2f8f5b;
+  --green-light: #e4f6ed;
+  --red: #d3454b;
+  --red-light: #fbe6e7;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-display);
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(31,95,139,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31,95,139,0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
